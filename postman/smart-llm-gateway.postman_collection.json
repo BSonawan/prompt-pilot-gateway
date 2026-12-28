@@ -1,0 +1,83 @@
+{
+  "info": {
+    "name": "Smart LLM Gateway API",
+    "description": "Sample Postman collection for testing Rate Limiter, Smart Cache, Token Optimizer, Circuit Breaker, and Monitoring endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "apiKey", "value": "student-demo-key-1" }
+  ],
+  "item": [
+    {
+      "name": "1. Chat Request (Full Optimization + Caching)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-API-Key", "value": "{{apiKey}}" }
+        ],
+        "url": "{{baseUrl}}/api/v1/chat",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-4o-mini\",\n  \"systemPrompt\": \"You are a Java backend engineering mentor.\",\n  \"prompt\": \"Explain how the token bucket rate limiter works and show a clean Java snippet.\",\n  \"history\": [\n    { \"role\": \"user\", \"content\": \"Hi, I am an MCA student preparing for backend interviews.\" },\n    { \"role\": \"assistant\", \"content\": \"Great! Let us review Java concurrency, Spring Boot, and Redis.\" },\n    { \"role\": \"user\", \"content\": \"What topics should I focus on?\" },\n    { \"role\": \"assistant\", \"content\": \"Focus on caching, rate limiting, and circuit breakers.\" },\n    { \"role\": \"user\", \"content\": \"Let us start with rate limiting today.\" },\n    { \"role\": \"assistant\", \"content\": \"Sure, ask your question about rate limiting.\" }\n  ],\n  \"documents\": [\n    \"# Token Bucket Algorithm\\nA token bucket holds up to capacity tokens and refills at a constant rate. Each API request consumes one token. If the bucket is empty, the gateway rejects the request with HTTP 429.\\n\\n```java\\nBandwidth limit = Bandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();\\n```\",\n    \"# Token Bucket Algorithm\\nA token bucket holds up to capacity tokens and refills at a constant rate. Each API request consumes one token. If the bucket is empty, the gateway rejects the request with HTTP 429.\",\n    \"# UnrelatedHR Policy\\nAnnual leave requests must be submitted two weeks prior to planned travel dates in the HR portal.\",\n    \"# Cafeteria Menu\\nMonday lunch serves vegetable biryani, dal tadka, and fresh fruit salad.\"\n  ],\n  \"cacheEnabled\": true,\n  \"maxOutputTokens\": 300,\n  \"temperature\": 0.2\n}"
+        }
+      }
+    },
+    {
+      "name": "2. Chat Request (Optimizer Disabled Comparison)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-API-Key", "value": "{{apiKey}}" }
+        ],
+        "url": "{{baseUrl}}/api/v1/chat",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-4o-mini\",\n  \"prompt\": \"Explain Redis exact cache vs pgvector semantic cache.\",\n  \"cacheEnabled\": false,\n  \"optimizerConfig\": {\n    \"optimizationEnabled\": false\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "3. Health Check",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/health" }
+    },
+    {
+      "name": "4. Overall Gateway Statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/stats" }
+    },
+    {
+      "name": "5. Token Statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/stats/tokens" }
+    },
+    {
+      "name": "6. Cache Statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/stats/cache" }
+    },
+    {
+      "name": "7. Redis & Fallback Status",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/stats/redis" }
+    },
+    {
+      "name": "8. Circuit Breaker Status",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/circuit-breaker" }
+    },
+    {
+      "name": "9. Get Optimizer Config",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/optimizer/config" }
+    },
+    {
+      "name": "10. Update Optimizer Config",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/v1/optimizer/config",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"optimizationEnabled\": true,\n  \"chatHistoryOptimizationEnabled\": true,\n  \"documentOptimizationEnabled\": true,\n  \"duplicateRemovalEnabled\": true,\n  \"responseLengthControlEnabled\": true,\n  \"keepRecentMessages\": 4,\n  \"maxDocumentSections\": 3,\n  \"minDocumentSectionScore\": 0.05,\n  \"defaultMaxOutputTokens\": 400,\n  \"appendConcisePromptInstruction\": false\n}"
+        }
+      }
+    }
+  ]
+}

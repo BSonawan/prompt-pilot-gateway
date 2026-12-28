@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+gateway:
+  providers:
+    primary:
+      type: ${PRIMARY_LLM_TYPE:openai}
+    backup:
+      type: ${BACKUP_LLM_TYPE:gemini}
+
+logging:
+  level:
+    com.smartllmgateway: INFO
+    org.springframework: WARN

@@ -1,0 +1,107 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: smart-llm-gateway
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: false
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 1000ms
+      connect-timeout: 1000ms
+
+gateway:
+  rate-limiter:
+    capacity: 20
+    refill-tokens: 20
+    refill-period-seconds: 60
+    key-prefix: "gateway:ratelimit:"
+  cache:
+    exact-cache-enabled: true
+    semantic-cache-enabled: true
+    exact-cache-ttl-seconds: 3600
+    semantic-cache-ttl-seconds: 86400
+    semantic-similarity-threshold: 0.90
+    embedding-dimensions: 384
+    embedding-provider: ${EMBEDDING_PROVIDER_TYPE:local}
+    openai-embedding-model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+  optimizer:
+    optimization-enabled: true
+    chat-history-optimization-enabled: true
+    document-optimization-enabled: true
+    duplicate-removal-enabled: true
+    response-length-control-enabled: true
+    keep-recent-messages: 4
+    max-document-sections: 3
+    min-document-section-score: 0.05
+    default-max-output-tokens: 512
+    max-input-tokens: 4096
+    append-concise-prompt-instruction: false
+  providers:
+    primary:
+      type: ${PRIMARY_LLM_TYPE:fake}
+      name: primary-llm
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1}
+      api-key: ${OPENAI_API_KEY:}
+      model: ${OPENAI_MODEL:gpt-4o-mini}
+      timeout-ms: 15000
+    backup:
+      type: ${BACKUP_LLM_TYPE:fake-backup}
+      name: backup-llm
+      base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com/v1beta}
+      api-key: ${GEMINI_API_KEY:}
+      model: ${GEMINI_MODEL:gemini-2.0-flash}
+      timeout-ms: 15000
+  pricing:
+    models:
+      gpt-4o-mini:
+        input-cost-per-million-usd: 0.15
+        output-cost-per-million-usd: 0.60
+      gpt-4o:
+        input-cost-per-million-usd: 2.50
+        output-cost-per-million-usd: 10.00
+      gpt-3.5-turbo:
+        input-cost-per-million-usd: 0.50
+        output-cost-per-million-usd: 1.50
+      gemini-2.0-flash:
+        input-cost-per-million-usd: 0.10
+        output-cost-per-million-usd: 0.40
+      gemini-1.5-flash:
+        input-cost-per-million-usd: 0.075
+        output-cost-per-million-usd: 0.30
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      primaryLlm:
+        register-health-indicator: true
+        sliding-window-type: COUNT_BASED
+        sliding-window-size: 6
+        minimum-number-of-calls: 4
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 10s
+        permitted-number-of-calls-in-half-open-state: 2
+        automatic-transition-from-open-to-half-open-enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,circuitbreakers

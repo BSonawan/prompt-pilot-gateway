@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Token Bucket Rate Limiting works in our gateway and mention Bucket4j.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Token Bucket Rate Limiting for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Token Bucket Rate Limiting step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include Bucket4j in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight Bucket4j clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with rate limiter?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for rate limiter."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Bucket4j",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Redis Distributed Caching works in our gateway and mention StringRedisTemplate.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Redis Distributed Caching for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Redis Distributed Caching step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include StringRedisTemplate in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight StringRedisTemplate clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with exact cache?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for exact cache."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "StringRedisTemplate",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how pgvector Similarity Search works in our gateway and mention cosine distance.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying pgvector Similarity Search for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of pgvector Similarity Search step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include cosine distance in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight cosine distance clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with pgvector?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for pgvector."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "cosine distance",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Resilience4j Circuit Breaker works in our gateway and mention HALF_OPEN.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Resilience4j Circuit Breaker for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Resilience4j Circuit Breaker step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include HALF_OPEN in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight HALF_OPEN clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with circuit breaker?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for circuit breaker."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "HALF_OPEN",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Spring Boot REST Validation works in our gateway and mention @RestControllerAdvice.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Spring Boot REST Validation for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Spring Boot REST Validation step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include @RestControllerAdvice in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight @RestControllerAdvice clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with validation?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for validation."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@RestControllerAdvice",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Java 21 Virtual Threads works in our gateway and mention Executors.newVirtualThreadPerTaskExecutor.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Java 21 Virtual Threads for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Java 21 Virtual Threads step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include Executors.newVirtualThreadPerTaskExecutor in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight Executors.newVirtualThreadPerTaskExecutor clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with virtual threads?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for virtual threads."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Executors.newVirtualThreadPerTaskExecutor",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how PostgreSQL HNSW Indexing works in our gateway and mention vector_cosine_ops.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying PostgreSQL HNSW Indexing for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of PostgreSQL HNSW Indexing step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include vector_cosine_ops in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight vector_cosine_ops clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with HNSW index?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for HNSW index."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "vector_cosine_ops",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how JTokkit BPE Tokenization works in our gateway and mention CL100K_BASE.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying JTokkit BPE Tokenization for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of JTokkit BPE Tokenization step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include CL100K_BASE in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight CL100K_BASE clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with tokenizer?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for tokenizer."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "CL100K_BASE",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Spring Data JPA Auditing works in our gateway and mention @Entity.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Spring Data JPA Auditing for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Spring Data JPA Auditing step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include @Entity in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight @Entity clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with JPA repository?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for JPA repository."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@Entity",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Docker Compose Healthchecks works in our gateway and mention pg_isready.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Docker Compose Healthchecks for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Docker Compose Healthchecks step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include pg_isready in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight pg_isready clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with Docker Compose?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for Docker Compose."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "pg_isready",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Token Bucket Rate Limiting works in our gateway and mention Bucket4j.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Token Bucket Rate Limiting for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Token Bucket Rate Limiting step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include Bucket4j in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight Bucket4j clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with rate limiter?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for rate limiter."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Bucket4j",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Redis Distributed Caching works in our gateway and mention StringRedisTemplate.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Redis Distributed Caching for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Redis Distributed Caching step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include StringRedisTemplate in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight StringRedisTemplate clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with exact cache?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for exact cache."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "StringRedisTemplate",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how pgvector Similarity Search works in our gateway and mention cosine distance.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying pgvector Similarity Search for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of pgvector Similarity Search step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include cosine distance in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight cosine distance clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with pgvector?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for pgvector."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "cosine distance",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Resilience4j Circuit Breaker works in our gateway and mention HALF_OPEN.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Resilience4j Circuit Breaker for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Resilience4j Circuit Breaker step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include HALF_OPEN in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight HALF_OPEN clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with circuit breaker?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for circuit breaker."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "HALF_OPEN",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "chat_history_compression",
+    "systemPrompt": "You are a concise Java 21 Spring Boot mentor.",
+    "prompt": "Summarize how Spring Boot REST Validation works in our gateway and mention @RestControllerAdvice.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hello, I am studying Spring Boot REST Validation for my MCA backend interview next week."
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome! Let us walk through the fundamentals of Spring Boot REST Validation step by step."
+      },
+      {
+        "role": "user",
+        "content": "Can you keep your answers beginner friendly with clear examples?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I will explain concepts simply and connect them to Java 21 and Spring Boot."
+      },
+      {
+        "role": "user",
+        "content": "[IMPORTANT] Always include @RestControllerAdvice in your final explanation."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will highlight @RestControllerAdvice clearly."
+      },
+      {
+        "role": "user",
+        "content": "What production failure mode happens most with validation?"
+      },
+      {
+        "role": "assistant",
+        "content": "Network partitions, timeouts, and misconfigured thresholds are the most common pitfalls for validation."
+      }
+    ],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@RestControllerAdvice",
+      "Java 21"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Token Bucket Rate Limiting implemented using Bucket4j?",
+    "history": [],
+    "documents": [
+      "# Token Bucket Rate Limiting Implementation Guide\nOur Smart LLM Gateway uses Bucket4j to implement rate limiter cleanly.\n\n```java\nBandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Bucket4j",
+      "Bandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Redis Distributed Caching implemented using StringRedisTemplate?",
+    "history": [],
+    "documents": [
+      "# Redis Distributed Caching Implementation Guide\nOur Smart LLM Gateway uses StringRedisTemplate to implement exact cache cleanly.\n\n```java\nredisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));\n```",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "StringRedisTemplate",
+      "redisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is pgvector Similarity Search implemented using cosine distance?",
+    "history": [],
+    "documents": [
+      "# pgvector Similarity Search Implementation Guide\nOur Smart LLM Gateway uses cosine distance to implement pgvector cleanly.\n\n```java\nSELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;\n```",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "cosine distance",
+      "SELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Resilience4j Circuit Breaker implemented using HALF_OPEN?",
+    "history": [],
+    "documents": [
+      "# Resilience4j Circuit Breaker Implementation Guide\nOur Smart LLM Gateway uses HALF_OPEN to implement circuit breaker cleanly.\n\n```java\nCircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));\n```",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "HALF_OPEN",
+      "CircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Spring Boot REST Validation implemented using @RestControllerAdvice?",
+    "history": [],
+    "documents": [
+      "# Spring Boot REST Validation Implementation Guide\nOur Smart LLM Gateway uses @RestControllerAdvice to implement validation cleanly.\n\n```java\n@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@RestControllerAdvice",
+      "@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Java 21 Virtual Threads implemented using Executors.newVirtualThreadPerTaskExecutor?",
+    "history": [],
+    "documents": [
+      "# Java 21 Virtual Threads Implementation Guide\nOur Smart LLM Gateway uses Executors.newVirtualThreadPerTaskExecutor to implement virtual threads cleanly.\n\n```java\ntry (var executor = Executors.newVirtualThreadPerTaskExecutor()) { executor.submit(task); }\n```",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Executors.newVirtualThreadPerTaskExecutor",
+      "try (var executor = Executors.newVirtualThreadPerTaskExecutor()) { executor.submit(task); }"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is PostgreSQL HNSW Indexing implemented using vector_cosine_ops?",
+    "history": [],
+    "documents": [
+      "# PostgreSQL HNSW Indexing Implementation Guide\nOur Smart LLM Gateway uses vector_cosine_ops to implement HNSW index cleanly.\n\n```java\nCREATE INDEX idx_emb ON semantic_cache_entries USING hnsw (embedding vector_cosine_ops);\n```",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "vector_cosine_ops",
+      "CREATE INDEX idx_emb ON semantic_cache_entries USING hnsw (embedding vector_cosine_ops);"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is JTokkit BPE Tokenization implemented using CL100K_BASE?",
+    "history": [],
+    "documents": [
+      "# JTokkit BPE Tokenization Implementation Guide\nOur Smart LLM Gateway uses CL100K_BASE to implement tokenizer cleanly.\n\n```java\nEncoding enc = Encodings.newDefaultEncodingRegistry().getEncoding(EncodingType.CL100K_BASE);\n```",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "CL100K_BASE",
+      "Encoding enc = Encodings.newDefaultEncodingRegistry().getEncoding(EncodingType.CL100K_BASE);"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Spring Data JPA Auditing implemented using @Entity?",
+    "history": [],
+    "documents": [
+      "# Spring Data JPA Auditing Implementation Guide\nOur Smart LLM Gateway uses @Entity to implement JPA repository cleanly.\n\n```java\n@Query(\"SELECT COALESCE(SUM(r.tokensSaved), 0) FROM RequestAuditLog r\")\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@Entity",
+      "@Query(\"SELECT COALESCE(SUM(r.tokensSaved), 0) FROM RequestAuditLog r\")"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Docker Compose Healthchecks implemented using pg_isready?",
+    "history": [],
+    "documents": [
+      "# Docker Compose Healthchecks Implementation Guide\nOur Smart LLM Gateway uses pg_isready to implement Docker Compose cleanly.\n\n```java\nhealthcheck:\n  test: [\"CMD-SHELL\", \"pg_isready -U gateway_user\"]\n```",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "pg_isready",
+      "healthcheck:\n  test: [\"CMD-SHELL\", \"pg_isready -U gateway_user\"]"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Token Bucket Rate Limiting implemented using Bucket4j?",
+    "history": [],
+    "documents": [
+      "# Token Bucket Rate Limiting Implementation Guide\nOur Smart LLM Gateway uses Bucket4j to implement rate limiter cleanly.\n\n```java\nBandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();\n```",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Bucket4j",
+      "Bandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Redis Distributed Caching implemented using StringRedisTemplate?",
+    "history": [],
+    "documents": [
+      "# Redis Distributed Caching Implementation Guide\nOur Smart LLM Gateway uses StringRedisTemplate to implement exact cache cleanly.\n\n```java\nredisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));\n```",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "StringRedisTemplate",
+      "redisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is pgvector Similarity Search implemented using cosine distance?",
+    "history": [],
+    "documents": [
+      "# pgvector Similarity Search Implementation Guide\nOur Smart LLM Gateway uses cosine distance to implement pgvector cleanly.\n\n```java\nSELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "cosine distance",
+      "SELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Resilience4j Circuit Breaker implemented using HALF_OPEN?",
+    "history": [],
+    "documents": [
+      "# Resilience4j Circuit Breaker Implementation Guide\nOur Smart LLM Gateway uses HALF_OPEN to implement circuit breaker cleanly.\n\n```java\nCircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));\n```",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "HALF_OPEN",
+      "CircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "document_section_filtering",
+    "systemPrompt": "Answer strictly using the relevant technical documentation.",
+    "prompt": "How is Spring Boot REST Validation implemented using @RestControllerAdvice?",
+    "history": [],
+    "documents": [
+      "# Spring Boot REST Validation Implementation Guide\nOur Smart LLM Gateway uses @RestControllerAdvice to implement validation cleanly.\n\n```java\n@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)\n```",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@RestControllerAdvice",
+      "@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Token Bucket Rate Limiting protects downstream services and improves reliability across multiple nodes using Bucket4j.\n\n```java\nBandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();\n```\n\nIn production distributed systems, Token Bucket Rate Limiting protects downstream services and improves reliability across multiple nodes using Bucket4j.\n\nIn production distributed systems, Token Bucket Rate Limiting protects downstream services and improves reliability across multiple nodes using Bucket4j.\n\nExplain the code above for Token Bucket Rate Limiting.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Token Bucket Rate Limiting protects downstream services and improves reliability across multiple nodes using Bucket4j.\n\nIn production distributed systems, Token Bucket Rate Limiting protects downstream services and improves reliability across multiple nodes using Bucket4j.",
+    "requiredCodeOrKeywords": [
+      "Bandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();",
+      "Bucket4j"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Redis Distributed Caching protects downstream services and improves reliability across multiple nodes using StringRedisTemplate.\n\n```java\nredisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));\n```\n\nIn production distributed systems, Redis Distributed Caching protects downstream services and improves reliability across multiple nodes using StringRedisTemplate.\n\nIn production distributed systems, Redis Distributed Caching protects downstream services and improves reliability across multiple nodes using StringRedisTemplate.\n\nExplain the code above for Redis Distributed Caching.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Redis Distributed Caching protects downstream services and improves reliability across multiple nodes using StringRedisTemplate.\n\nIn production distributed systems, Redis Distributed Caching protects downstream services and improves reliability across multiple nodes using StringRedisTemplate.",
+    "requiredCodeOrKeywords": [
+      "redisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));",
+      "StringRedisTemplate"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, pgvector Similarity Search protects downstream services and improves reliability across multiple nodes using cosine distance.\n\n```java\nSELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;\n```\n\nIn production distributed systems, pgvector Similarity Search protects downstream services and improves reliability across multiple nodes using cosine distance.\n\nIn production distributed systems, pgvector Similarity Search protects downstream services and improves reliability across multiple nodes using cosine distance.\n\nExplain the code above for pgvector Similarity Search.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, pgvector Similarity Search protects downstream services and improves reliability across multiple nodes using cosine distance.\n\nIn production distributed systems, pgvector Similarity Search protects downstream services and improves reliability across multiple nodes using cosine distance.",
+    "requiredCodeOrKeywords": [
+      "SELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;",
+      "cosine distance"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Resilience4j Circuit Breaker protects downstream services and improves reliability across multiple nodes using HALF_OPEN.\n\n```java\nCircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));\n```\n\nIn production distributed systems, Resilience4j Circuit Breaker protects downstream services and improves reliability across multiple nodes using HALF_OPEN.\n\nIn production distributed systems, Resilience4j Circuit Breaker protects downstream services and improves reliability across multiple nodes using HALF_OPEN.\n\nExplain the code above for Resilience4j Circuit Breaker.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Resilience4j Circuit Breaker protects downstream services and improves reliability across multiple nodes using HALF_OPEN.\n\nIn production distributed systems, Resilience4j Circuit Breaker protects downstream services and improves reliability across multiple nodes using HALF_OPEN.",
+    "requiredCodeOrKeywords": [
+      "CircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));",
+      "HALF_OPEN"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Spring Boot REST Validation protects downstream services and improves reliability across multiple nodes using @RestControllerAdvice.\n\n```java\n@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)\n```\n\nIn production distributed systems, Spring Boot REST Validation protects downstream services and improves reliability across multiple nodes using @RestControllerAdvice.\n\nIn production distributed systems, Spring Boot REST Validation protects downstream services and improves reliability across multiple nodes using @RestControllerAdvice.\n\nExplain the code above for Spring Boot REST Validation.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Spring Boot REST Validation protects downstream services and improves reliability across multiple nodes using @RestControllerAdvice.\n\nIn production distributed systems, Spring Boot REST Validation protects downstream services and improves reliability across multiple nodes using @RestControllerAdvice.",
+    "requiredCodeOrKeywords": [
+      "@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)",
+      "@RestControllerAdvice"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Java 21 Virtual Threads protects downstream services and improves reliability across multiple nodes using Executors.newVirtualThreadPerTaskExecutor.\n\n```java\ntry (var executor = Executors.newVirtualThreadPerTaskExecutor()) { executor.submit(task); }\n```\n\nIn production distributed systems, Java 21 Virtual Threads protects downstream services and improves reliability across multiple nodes using Executors.newVirtualThreadPerTaskExecutor.\n\nIn production distributed systems, Java 21 Virtual Threads protects downstream services and improves reliability across multiple nodes using Executors.newVirtualThreadPerTaskExecutor.\n\nExplain the code above for Java 21 Virtual Threads.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Java 21 Virtual Threads protects downstream services and improves reliability across multiple nodes using Executors.newVirtualThreadPerTaskExecutor.\n\nIn production distributed systems, Java 21 Virtual Threads protects downstream services and improves reliability across multiple nodes using Executors.newVirtualThreadPerTaskExecutor.",
+    "requiredCodeOrKeywords": [
+      "try (var executor = Executors.newVirtualThreadPerTaskExecutor()) { executor.submit(task); }",
+      "Executors.newVirtualThreadPerTaskExecutor"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, PostgreSQL HNSW Indexing protects downstream services and improves reliability across multiple nodes using vector_cosine_ops.\n\n```java\nCREATE INDEX idx_emb ON semantic_cache_entries USING hnsw (embedding vector_cosine_ops);\n```\n\nIn production distributed systems, PostgreSQL HNSW Indexing protects downstream services and improves reliability across multiple nodes using vector_cosine_ops.\n\nIn production distributed systems, PostgreSQL HNSW Indexing protects downstream services and improves reliability across multiple nodes using vector_cosine_ops.\n\nExplain the code above for PostgreSQL HNSW Indexing.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, PostgreSQL HNSW Indexing protects downstream services and improves reliability across multiple nodes using vector_cosine_ops.\n\nIn production distributed systems, PostgreSQL HNSW Indexing protects downstream services and improves reliability across multiple nodes using vector_cosine_ops.",
+    "requiredCodeOrKeywords": [
+      "CREATE INDEX idx_emb ON semantic_cache_entries USING hnsw (embedding vector_cosine_ops);",
+      "vector_cosine_ops"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, JTokkit BPE Tokenization protects downstream services and improves reliability across multiple nodes using CL100K_BASE.\n\n```java\nEncoding enc = Encodings.newDefaultEncodingRegistry().getEncoding(EncodingType.CL100K_BASE);\n```\n\nIn production distributed systems, JTokkit BPE Tokenization protects downstream services and improves reliability across multiple nodes using CL100K_BASE.\n\nIn production distributed systems, JTokkit BPE Tokenization protects downstream services and improves reliability across multiple nodes using CL100K_BASE.\n\nExplain the code above for JTokkit BPE Tokenization.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, JTokkit BPE Tokenization protects downstream services and improves reliability across multiple nodes using CL100K_BASE.\n\nIn production distributed systems, JTokkit BPE Tokenization protects downstream services and improves reliability across multiple nodes using CL100K_BASE.",
+    "requiredCodeOrKeywords": [
+      "Encoding enc = Encodings.newDefaultEncodingRegistry().getEncoding(EncodingType.CL100K_BASE);",
+      "CL100K_BASE"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Spring Data JPA Auditing protects downstream services and improves reliability across multiple nodes using @Entity.\n\n```java\n@Query(\"SELECT COALESCE(SUM(r.tokensSaved), 0) FROM RequestAuditLog r\")\n```\n\nIn production distributed systems, Spring Data JPA Auditing protects downstream services and improves reliability across multiple nodes using @Entity.\n\nIn production distributed systems, Spring Data JPA Auditing protects downstream services and improves reliability across multiple nodes using @Entity.\n\nExplain the code above for Spring Data JPA Auditing.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Spring Data JPA Auditing protects downstream services and improves reliability across multiple nodes using @Entity.\n\nIn production distributed systems, Spring Data JPA Auditing protects downstream services and improves reliability across multiple nodes using @Entity.",
+    "requiredCodeOrKeywords": [
+      "@Query(\"SELECT COALESCE(SUM(r.tokensSaved), 0) FROM RequestAuditLog r\")",
+      "@Entity"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "duplicate_removal_with_code",
+    "systemPrompt": "Explain the code snippet clearly.",
+    "prompt": "In production distributed systems, Docker Compose Healthchecks protects downstream services and improves reliability across multiple nodes using pg_isready.\n\n```java\nhealthcheck:\n  test: [\"CMD-SHELL\", \"pg_isready -U gateway_user\"]\n```\n\nIn production distributed systems, Docker Compose Healthchecks protects downstream services and improves reliability across multiple nodes using pg_isready.\n\nIn production distributed systems, Docker Compose Healthchecks protects downstream services and improves reliability across multiple nodes using pg_isready.\n\nExplain the code above for Docker Compose Healthchecks.",
+    "history": [],
+    "documents": [],
+    "context": "In production distributed systems, Docker Compose Healthchecks protects downstream services and improves reliability across multiple nodes using pg_isready.\n\nIn production distributed systems, Docker Compose Healthchecks protects downstream services and improves reliability across multiple nodes using pg_isready.",
+    "requiredCodeOrKeywords": [
+      "healthcheck:\n  test: [\"CMD-SHELL\", \"pg_isready -U gateway_user\"]",
+      "pg_isready"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "combined_full_pipeline",
+    "systemPrompt": "You are a senior Java architect.",
+    "prompt": "Token Bucket Rate Limiting relies on Bucket4j to ensure consistent gateway behavior under high concurrency.\n\nToken Bucket Rate Limiting relies on Bucket4j to ensure consistent gateway behavior under high concurrency.\n\nExplain how Token Bucket Rate Limiting integrates into the gateway.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, let us review the Smart LLM Gateway architecture."
+      },
+      {
+        "role": "assistant",
+        "content": "Sure: Rate Limiter -> Cache -> Optimizer -> Circuit Breaker -> LLM."
+      },
+      {
+        "role": "user",
+        "content": "What stack are we using?"
+      },
+      {
+        "role": "assistant",
+        "content": "Java 21, Spring Boot 3, Redis, PostgreSQL with pgvector."
+      },
+      {
+        "role": "user",
+        "content": "Let us inspect Token Bucket Rate Limiting next."
+      },
+      {
+        "role": "assistant",
+        "content": "Great, let us examine Bucket4j details."
+      }
+    ],
+    "documents": [
+      "# Token Bucket Rate Limiting\nToken Bucket Rate Limiting relies on Bucket4j to ensure consistent gateway behavior under high concurrency.\n\n```java\nBandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "Bandwidth.builder().capacity(20).refillGreedy(20, Duration.ofMinutes(1)).build();",
+      "Bucket4j"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "combined_full_pipeline",
+    "systemPrompt": "You are a senior Java architect.",
+    "prompt": "Redis Distributed Caching relies on StringRedisTemplate to ensure consistent gateway behavior under high concurrency.\n\nRedis Distributed Caching relies on StringRedisTemplate to ensure consistent gateway behavior under high concurrency.\n\nExplain how Redis Distributed Caching integrates into the gateway.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, let us review the Smart LLM Gateway architecture."
+      },
+      {
+        "role": "assistant",
+        "content": "Sure: Rate Limiter -> Cache -> Optimizer -> Circuit Breaker -> LLM."
+      },
+      {
+        "role": "user",
+        "content": "What stack are we using?"
+      },
+      {
+        "role": "assistant",
+        "content": "Java 21, Spring Boot 3, Redis, PostgreSQL with pgvector."
+      },
+      {
+        "role": "user",
+        "content": "Let us inspect Redis Distributed Caching next."
+      },
+      {
+        "role": "assistant",
+        "content": "Great, let us examine StringRedisTemplate details."
+      }
+    ],
+    "documents": [
+      "# Redis Distributed Caching\nRedis Distributed Caching relies on StringRedisTemplate to ensure consistent gateway behavior under high concurrency.\n\n```java\nredisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));\n```",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal.",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "redisTemplate.opsForValue().set(key, payload, Duration.ofHours(1));",
+      "StringRedisTemplate"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "combined_full_pipeline",
+    "systemPrompt": "You are a senior Java architect.",
+    "prompt": "pgvector Similarity Search relies on cosine distance to ensure consistent gateway behavior under high concurrency.\n\npgvector Similarity Search relies on cosine distance to ensure consistent gateway behavior under high concurrency.\n\nExplain how pgvector Similarity Search integrates into the gateway.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, let us review the Smart LLM Gateway architecture."
+      },
+      {
+        "role": "assistant",
+        "content": "Sure: Rate Limiter -> Cache -> Optimizer -> Circuit Breaker -> LLM."
+      },
+      {
+        "role": "user",
+        "content": "What stack are we using?"
+      },
+      {
+        "role": "assistant",
+        "content": "Java 21, Spring Boot 3, Redis, PostgreSQL with pgvector."
+      },
+      {
+        "role": "user",
+        "content": "Let us inspect pgvector Similarity Search next."
+      },
+      {
+        "role": "assistant",
+        "content": "Great, let us examine cosine distance details."
+      }
+    ],
+    "documents": [
+      "# pgvector Similarity Search\npgvector Similarity Search relies on cosine distance to ensure consistent gateway behavior under high concurrency.\n\n```java\nSELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;\n```",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances.",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "SELECT id, 1 - (embedding <=> CAST(:vec AS vector)) AS sim FROM semantic_cache_entries;",
+      "cosine distance"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "combined_full_pipeline",
+    "systemPrompt": "You are a senior Java architect.",
+    "prompt": "Resilience4j Circuit Breaker relies on HALF_OPEN to ensure consistent gateway behavior under high concurrency.\n\nResilience4j Circuit Breaker relies on HALF_OPEN to ensure consistent gateway behavior under high concurrency.\n\nExplain how Resilience4j Circuit Breaker integrates into the gateway.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, let us review the Smart LLM Gateway architecture."
+      },
+      {
+        "role": "assistant",
+        "content": "Sure: Rate Limiter -> Cache -> Optimizer -> Circuit Breaker -> LLM."
+      },
+      {
+        "role": "user",
+        "content": "What stack are we using?"
+      },
+      {
+        "role": "assistant",
+        "content": "Java 21, Spring Boot 3, Redis, PostgreSQL with pgvector."
+      },
+      {
+        "role": "user",
+        "content": "Let us inspect Resilience4j Circuit Breaker next."
+      },
+      {
+        "role": "assistant",
+        "content": "Great, let us examine HALF_OPEN details."
+      }
+    ],
+    "documents": [
+      "# Resilience4j Circuit Breaker\nResilience4j Circuit Breaker relies on HALF_OPEN to ensure consistent gateway behavior under high concurrency.\n\n```java\nCircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));\n```",
+      "# Facility Parking Guidelines\nTwo-wheeler permits are issued at Gate B while four-wheeler passes require badge verification at the security desk.",
+      "# Corporate Travel Reimbursement Policy\nEmployees must submit hotel receipts and boarding passes within 14 business days via the internal finance portal."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "CircuitBreaker.decorateSupplier(circuitBreaker, () -> primaryProvider.generate(req));",
+      "HALF_OPEN"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "combined_full_pipeline",
+    "systemPrompt": "You are a senior Java architect.",
+    "prompt": "Spring Boot REST Validation relies on @RestControllerAdvice to ensure consistent gateway behavior under high concurrency.\n\nSpring Boot REST Validation relies on @RestControllerAdvice to ensure consistent gateway behavior under high concurrency.\n\nExplain how Spring Boot REST Validation integrates into the gateway.",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, let us review the Smart LLM Gateway architecture."
+      },
+      {
+        "role": "assistant",
+        "content": "Sure: Rate Limiter -> Cache -> Optimizer -> Circuit Breaker -> LLM."
+      },
+      {
+        "role": "user",
+        "content": "What stack are we using?"
+      },
+      {
+        "role": "assistant",
+        "content": "Java 21, Spring Boot 3, Redis, PostgreSQL with pgvector."
+      },
+      {
+        "role": "user",
+        "content": "Let us inspect Spring Boot REST Validation next."
+      },
+      {
+        "role": "assistant",
+        "content": "Great, let us examine @RestControllerAdvice details."
+      }
+    ],
+    "documents": [
+      "# Spring Boot REST Validation\nSpring Boot REST Validation relies on @RestControllerAdvice to ensure consistent gateway behavior under high concurrency.\n\n```java\n@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)\n```",
+      "# Office Cafeteria Menu\nMonday serves dal makhani, jeera rice, paneer tikka, and seasonal fruit salad. Tuesday offers masala dosa and filter coffee.",
+      "# Annual Company Retreat Schedule\nMorning yoga begins at 7:00 AM on the lawn followed by team building games and evening cultural performances."
+    ],
+    "context": null,
+    "requiredCodeOrKeywords": [
+      "@PostMapping(\"/api/v1/chat\") public ResponseEntity<ChatResponse> chat(@Valid @RequestBody ChatRequest req)",
+      "@RestControllerAdvice"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "minimal_clean_prompt",
+    "systemPrompt": "Be concise.",
+    "prompt": "What is Java 21?",
+    "history": [],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": []
+  },
+  {
+    "id": 47,
+    "category": "minimal_clean_prompt",
+    "systemPrompt": "Be concise.",
+    "prompt": "Explain Redis TTL.",
+    "history": [],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": []
+  },
+  {
+    "id": 48,
+    "category": "minimal_clean_prompt",
+    "systemPrompt": "Be concise.",
+    "prompt": "What is HTTP 429?",
+    "history": [],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": []
+  },
+  {
+    "id": 49,
+    "category": "minimal_clean_prompt",
+    "systemPrompt": "Be concise.",
+    "prompt": "Define cosine similarity.",
+    "history": [],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": []
+  },
+  {
+    "id": 50,
+    "category": "minimal_clean_prompt",
+    "systemPrompt": "Be concise.",
+    "prompt": "What is a circuit breaker?",
+    "history": [],
+    "documents": [],
+    "context": null,
+    "requiredCodeOrKeywords": []
+  }
+]
